@@ -14,3 +14,7 @@
 - [RSS 订阅](https://testgeigei.github.io/engineering-notes/feed.xml)
 - [讨论与选题](https://github.com/testgeigei/engineering-notes/discussions)
 - [纠错反馈](https://github.com/testgeigei/engineering-notes/issues/new/choose)
+
+- [专题路线](https://testgeigei.github.io/engineering-notes/topics/)
+- [订阅指南](https://testgeigei.github.io/engineering-notes/subscribe/)
+- [文章归档](https://testgeigei.github.io/engineering-notes/archive/)
