@@ -22,3 +22,9 @@
 在[讨论区](https://github.com/testgeigei/engineering-notes/discussions)描述真实场景，说明现在用的办法、哪里困难，以及期望得到什么例子。有复现步骤的工具问题请提交 [Issue](https://github.com/testgeigei/engineering-notes/issues/new/choose)。
 
 已发布版本见 [Releases](https://github.com/testgeigei/engineering-notes/releases)，文章更新通过 [RSS](https://testgeigei.github.io/engineering-notes/feed.xml)获取。
+
+## 阅读入口补充
+
+- [x] 独立子域名与 HTTPS
+- [x] 专题阅读页、订阅指南和文章归档
+- [x] 文章讨论入口与手机端目录
