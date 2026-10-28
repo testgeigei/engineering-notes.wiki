@@ -26,3 +26,10 @@
 文章正文维护在网站中，每篇都有稳定地址、示例和参考来源。Wiki 维护阅读路线与使用说明，方便你从问题找到文章。AI 辅助整理，编辑规则随[源代码仓库](https://github.com/testgeigei/engineering-notes/blob/main/CONTENT_POLICY.md)公开。实质修订会更新文章日期，历史版本可以在 Git 提交中查看。
 
 [全部笔记](https://testgeigei.github.io/engineering-notes/notes/) · [官方资料目录](https://testgeigei.github.io/engineering-notes/resources/) · [版本发布](https://github.com/testgeigei/engineering-notes/releases)
+
+
+## 更多阅读入口
+
+- [专题阅读路线](https://testgeigei.github.io/engineering-notes/topics/)
+- [订阅指南](https://testgeigei.github.io/engineering-notes/subscribe/)
+- [按时间浏览文章](https://testgeigei.github.io/engineering-notes/archive/)
