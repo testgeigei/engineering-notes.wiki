@@ -23,13 +23,14 @@
 
 ## 路线三：脚本与数据
 
-从隔离依赖开始，继续处理输入数据和查询性能。
+从隔离依赖开始，继续处理输入数据、查询性能和外部命令调用。
 
 1. [Python 虚拟环境：让依赖跟着项目走](https://testgeigei.github.io/engineering-notes/notes/python-venv-project-boundaries/)
 2. [JSON 解析失败，怎样把问题缩小到一个字段](https://testgeigei.github.io/engineering-notes/notes/json-debugging-small-input/)
 3. [SQL 变慢了，先看查询计划再加索引](https://testgeigei.github.io/engineering-notes/notes/sqlite-query-plan-first-step/)
+4. [Python 调用外部命令：把参数、失败和超时说清楚](https://testgeigei.github.io/engineering-notes/notes/python-subprocess-command-contract/)
 
-完成标志：能指出使用的解释器、出错字段，并通过查询计划寻找优化方向。
+完成标志：能指出使用的解释器、出错字段，通过查询计划寻找优化方向，并分别处理外部命令的非零退出与超时。
 
 ## 路线四：让问题和文档更清楚
 
